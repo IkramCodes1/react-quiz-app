@@ -23,14 +23,13 @@ https://react-quiz-app-wine-xi.vercel.app/
 * **JavaScript**
 * **HTML5**
 * **CSS3**
-* **ESLint**
 
 ## 📦 Installation
 
 Cloner le projet :
 
 ```bash
-git clone <URL_DE_TON_REPOSITORY>
+git clone https://github.com/IkramCodes1/react-quiz-app.git
 ```
 
 Accéder au dossier :
