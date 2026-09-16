@@ -1,12 +1,74 @@
-# React + Vite
+# 🧠 React Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Une application web interactive de quiz développée avec **React.js** et **Vite**.
+Elle permet aux utilisateurs de répondre à différentes questions et de suivre leur score.
 
-Currently, two official plugins are available:
+🔗 **Démo en ligne :**
+https://react-quiz-app-wine-xi.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Fonctionnalités
 
-## Expanding the ESLint configuration
+* 🎯 Répondre à des questions de quiz
+* ✅ Vérification des réponses
+* 📊 Calcul du score
+* 🔄 Navigation entre les questions
+* 📱 Interface responsive
+* ⚡ Application rapide grâce à Vite
+* 🎨 Interface simple et intuitive
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies utilisées
+
+* **React.js**
+* **Vite**
+* **JavaScript**
+* **HTML5**
+* **CSS3**
+* **ESLint**
+
+## 📦 Installation
+
+Cloner le projet :
+
+```bash
+git clone <URL_DE_TON_REPOSITORY>
+```
+
+Accéder au dossier :
+
+```bash
+cd react-quiz-app
+```
+
+Installer les dépendances :
+
+```bash
+npm install
+```
+
+Lancer le projet en développement :
+
+```bash
+npm run dev
+```
+
+L'application sera disponible sur :
+
+```text
+http://localhost:5173
+```
+
+## 🌐 Déploiement
+
+Le projet est déployé avec **Vercel**.
+
+🔗 https://react-quiz-app-wine-xi.vercel.app/
+
+## 👩‍💻 Auteur
+
+**Ikram Elabous**
+
+Développeuse Web Full Stack
+
+---
+
+⭐ Si ce projet vous plaît, n'hésitez pas à laisser une étoile sur le repository !
